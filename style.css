@@ -1,0 +1,247 @@
+/* Pengaturan Dasar dan Tema Hitam/Putih */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff; /* Diubah ke putih */
+    color: #000000; /* Diubah ke hitam */
+}
+
+header {
+    background-color: #000000; /* Diubah ke hitam */
+    color: white;
+    padding: 1em 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+/* Navigasi: Dibuat responsif (mobile-first) */
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    flex-direction: column; /* Ditumpuk di mobile */
+}
+
+nav ul li {
+    margin: 5px 0; /* Margin vertikal di mobile */
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 5px 10px;
+    transition: background-color 0.3s;
+    display: block; /* Memudahkan tap di mobile */
+}
+
+nav ul li a:hover {
+    background-color: #555555; /* Diubah ke abu-abu gelap */
+    border-radius: 5px;
+}
+
+/* Kontainer utama: Responsif */
+.container {
+    width: 90%; /* Lebih lebar di mobile */
+    max-width: 1200px; /* Batas maksimum di desktop */
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Grid Produk: Responsif */
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Kartu Produk: Responsif */
+.product-card {
+    border: 1px solid #ccc;
+    padding: 15px;
+    width: 100%; /* Lebar penuh di mobile */
+    box-sizing: border-box; /* Untuk padding yang benar */
+    text-align: center;
+    background-color: #fff;
+    border-radius: 8px;
+}
+
+/* Foto produk di dalam kartu */
+.product-card img {
+    width: 100%;
+    max-width: 250px; /* Batasi ukuran gambar agar tidak terlalu besar */
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    background-color: #eee; /* Latar belakang placeholder */
+}
+
+
+.product-card h3 {
+    color: #000000; /* Diubah ke hitam */
+    margin-top: 0;
+}
+
+.product-card a {
+    display: block;
+    margin-top: 10px;
+    color: white;
+    background-color: #333333; /* Diubah ke abu-abu gelap */
+    padding: 8px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.product-card a:hover {
+    background-color: #000000;
+}
+
+/* Formulir: Responsif */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="password"],
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; 
+}
+
+.form-group button {
+    background-color: #000000; /* Diubah ke hitam */
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.form-group button:hover {
+    background-color: #555555; /* Diubah ke abu-abu gelap */
+}
+
+/* Hero Section */
+.hero {
+    background: #333333; /* Diubah ke abu-abu gelap (placeholder.jpg tidak ada) */
+    color: white;
+    text-align: center;
+    padding: 80px 20px; /* Disesuaikan padding */
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    font-size: 2.5em;
+    margin-top: 0;
+}
+
+.hero p {
+    font-size: 1.2em;
+}
+
+/* Tombol di Hero */
+.hero-button {
+    background-color: #000000; /* Diubah ke hitam */
+    color: white; 
+    padding: 10px 20px; 
+    text-decoration: none; 
+    border-radius: 5px; 
+    display: inline-block; 
+    margin-top: 15px;
+    border: 1px solid white; /* Kontras di bg gelap */
+}
+
+.hero-button:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+
+/* Detail Produk: Responsif */
+.product-detail {
+    display: flex;
+    flex-direction: column; /* Ditumpuk di mobile */
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.product-image {
+    width: 100%; /* Lebar penuh di mobile */
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+    box-sizing: border-box;
+    min-height: 200px; /* Memberi ruang untuk placeholder */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-info {
+    width: 100%; /* Lebar penuh di mobile */
+}
+
+.product-info button {
+    background-color: #000000; /* Diubah ke hitam */
+    color: #ffffff; /* Diubah ke putih */
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.product-info button:hover {
+    background-color: #555555;
+}
+
+
+/* === Media Query untuk Desktop (Layar lebih besar dari 768px) === */
+
+@media (min-width: 768px) {
+    /* Navigasi kembali horizontal */
+    nav ul {
+        flex-direction: row;
+    }
+    nav ul li {
+        margin: 0 15px;
+    }
+    nav ul li a {
+        display: inline-block; /* Kembali ke normal */
+    }
+
+    /* Kartu produk mengecil (sekitar 3 kartu per baris) */
+    .product-card {
+        width: 300px;
+    }
+
+    /* Detail produk kembali berdampingan */
+    .product-detail {
+        flex-direction: row;
+    }
+    .product-image {
+        width: 40%;
+    }
+    .product-info {
+        width: 60%;
+    }
+}
